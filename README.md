@@ -60,7 +60,7 @@ A curated list of insanely awesome libraries for golang, packages and resources 
 - [coinpaprika-api-go-client](https://github.com/coinpaprika/coinpaprika-api-go-client) - Go client for CoinPaprika API. 12,000+ coins, 350+ exchanges, tickers, OHLCV, historical prices. Free, no API key.
 - [dexpaprika-sdk-go](https://github.com/coinpaprika/dexpaprika-sdk-go) - Go SDK for DexPaprika API. DEX data across 34 chains, 30M+ pools, 27M+ tokens. Free, no API key.
 - [eulerpool-go](https://github.com/eulerpool/eulerpool-go) - Go client for the Eulerpool financial data API (equities, fundamentals, macro, crypto, FX)
-- [aperiodic-cli](https://github.com/aperiodic-io/cli) - Go CLI for Aperiodic: downloads point-in-time crypto microstructure and order-flow metrics and raw trades as parquet, for perpetuals on venues including Binance, OKX and Hyperliquid. Free plan: every metric for 2025 on BTC, ETH, SOL and 10 RWA perps with a free API key; full data is paid.
+- [aperiodic-cli](https://github.com/aperiodic-io/cli) - Go CLI for Aperiodic: downloads point-in-time crypto microstructure and order-flow metrics and raw trades as parquet, for perpetuals on venues including Binance, OKX and Hyperliquid. Free plan: every metric for Q3 2026 on BTC, ETH, SOL and 10 RWA perps in hourly to daily bars with a free API key; full data is paid.
 
 ### Excel Integration
 
